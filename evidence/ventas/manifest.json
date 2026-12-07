@@ -1,0 +1,277 @@
+{
+  "id": "subject-ventas.manifest",
+  "ruta": "GET /manifest",
+  "esperado": "HTTP 200, `technicalId: \"subject-ventas\"`",
+  "muta": "no",
+  "via": "app :3219",
+  "status": 200,
+  "ms": 0,
+  "body": {
+    "id": "SUBJECT-ventas",
+    "technicalId": "subject-ventas",
+    "name": "Ventas",
+    "version": "0.6.10",
+    "image": "ghcr.io/opus-perpetuus/subject-ventas:0.6.10",
+    "compat": {
+      "nox": ">=0.5.0",
+      "kit": "^0.5.0"
+    },
+    "api": {
+      "basePath": "/",
+      "port": 3000,
+      "healthPath": "/health"
+    },
+    "permissions": [
+      {
+        "id": "subject.ventas.purchase-order.read",
+        "label": "Ver Órdenes de compra"
+      },
+      {
+        "id": "subject.ventas.purchase-order.write",
+        "label": "Editar Órdenes de compra"
+      },
+      {
+        "id": "subject.ventas.pedidos.read",
+        "label": "Ver Pedidos"
+      },
+      {
+        "id": "subject.ventas.pedidos.write",
+        "label": "Editar Pedidos"
+      },
+      {
+        "id": "subject.ventas.invoice-request.read",
+        "label": "Ver Solicitudes de facturación"
+      },
+      {
+        "id": "subject.ventas.invoice-request.write",
+        "label": "Editar Solicitudes de facturación"
+      },
+      {
+        "id": "subject.ventas.products.read",
+        "label": "Ver Productos"
+      },
+      {
+        "id": "subject.ventas.products.write",
+        "label": "Editar Productos"
+      },
+      {
+        "id": "subject.ventas.lista-de-precios.read",
+        "label": "Ver Lista de precios"
+      },
+      {
+        "id": "subject.ventas.lista-de-precios.write",
+        "label": "Editar Lista de precios"
+      },
+      {
+        "id": "subject.ventas.contacto.read",
+        "label": "Ver Contacto"
+      },
+      {
+        "id": "subject.ventas.contacto.write",
+        "label": "Editar Contacto"
+      },
+      {
+        "id": "subject.ventas.sku.read",
+        "label": "Ver Productos"
+      },
+      {
+        "id": "subject.ventas.sku.write",
+        "label": "Editar Productos"
+      },
+      {
+        "id": "subject.ventas.purchase-request.read",
+        "label": "Ver Solicitudes de compra"
+      },
+      {
+        "id": "subject.ventas.purchase-request.write",
+        "label": "Editar Solicitudes de compra"
+      },
+      {
+        "id": "subject.ventas.supplier-invoice.read",
+        "label": "Ver Facturas de proveedor"
+      },
+      {
+        "id": "subject.ventas.supplier-invoice.write",
+        "label": "Editar Facturas de proveedor"
+      },
+      {
+        "id": "subject.ventas.supplier-payment.read",
+        "label": "Ver Pagos a proveedor"
+      },
+      {
+        "id": "subject.ventas.supplier-payment.write",
+        "label": "Editar Pagos a proveedor"
+      }
+    ],
+    "menu": [
+      {
+        "id": "ventas.root",
+        "label": "Ventas",
+        "order": 0,
+        "children": [
+          {
+            "id": "ventas.purchase-order",
+            "label": "Órdenes de compra",
+            "pageId": "ventas.purchase-order",
+            "order": 0,
+            "path": "purchase-order",
+            "permission": "subject.ventas.purchase-order.read",
+            "icon": "document"
+          },
+          {
+            "id": "ventas.lista-de-precios",
+            "label": "Lista de precios",
+            "pageId": "ventas.lista-de-precios",
+            "order": 0,
+            "path": "lista-de-precios",
+            "permission": "subject.ventas.lista-de-precios.read",
+            "icon": "document"
+          },
+          {
+            "id": "ventas.contacto",
+            "label": "Contacto",
+            "pageId": "ventas.contacto",
+            "order": 0,
+            "path": "contacto",
+            "permission": "subject.ventas.contacto.read",
+            "icon": "document"
+          },
+          {
+            "id": "ventas.sku",
+            "label": "Productos",
+            "pageId": "ventas.sku",
+            "order": 0,
+            "path": "sku",
+            "permission": "subject.ventas.sku.read",
+            "icon": "document"
+          },
+          {
+            "id": "ventas.invoice-request",
+            "label": "Solicitudes de facturación",
+            "pageId": "ventas.invoice-request",
+            "order": 1,
+            "path": "invoice-request",
+            "permission": "subject.ventas.invoice-request.read",
+            "icon": "document"
+          },
+          {
+            "id": "ventas.purchase-request",
+            "label": "Solicitudes de compra",
+            "pageId": "ventas.purchase-request",
+            "order": 1,
+            "path": "purchase-request",
+            "permission": "subject.ventas.purchase-request.read",
+            "icon": "document"
+          },
+          {
+            "id": "ventas.supplier-invoice",
+            "label": "Facturas de proveedor",
+            "pageId": "ventas.supplier-invoice",
+            "order": 1,
+            "path": "supplier-invoice",
+            "permission": "subject.ventas.supplier-invoice.read",
+            "icon": "document"
+          },
+          {
+            "id": "ventas.supplier-payment",
+            "label": "Pagos a proveedor",
+            "pageId": "ventas.supplier-payment",
+            "order": 1,
+            "path": "supplier-payment",
+            "permission": "subject.ventas.supplier-payment.read",
+            "icon": "document"
+          },
+          {
+            "id": "ventas.pedidos",
+            "label": "Pedidos",
+            "pageId": "ventas.pedidos",
+            "order": 10,
+            "path": "pedidos",
+            "permission": "subject.ventas.pedidos.read",
+            "icon": "document"
+          },
+          {
+            "id": "ventas.products",
+            "label": "Productos",
+            "pageId": "ventas.products",
+            "order": 10,
+            "path": "products",
+            "permission": "subject.ventas.products.read",
+            "icon": "document"
+          }
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "id": "ventas.purchase-order",
+        "path": "purchase-order",
+        "permission": "subject.ventas.purchase-order.read"
+      },
+      {
+        "id": "ventas.pedidos",
+        "path": "pedidos",
+        "permission": "subject.ventas.pedidos.read"
+      },
+      {
+        "id": "ventas.invoice-request",
+        "path": "invoice-request",
+        "permission": "subject.ventas.invoice-request.read"
+      },
+      {
+        "id": "ventas.products",
+        "path": "products",
+        "permission": "subject.ventas.products.read"
+      },
+      {
+        "id": "ventas.lista-de-precios",
+        "path": "lista-de-precios",
+        "permission": "subject.ventas.lista-de-precios.read"
+      },
+      {
+        "id": "ventas.contacto",
+        "path": "contacto",
+        "permission": "subject.ventas.contacto.read"
+      },
+      {
+        "id": "ventas.sku",
+        "path": "sku",
+        "permission": "subject.ventas.sku.read"
+      },
+      {
+        "id": "ventas.purchase-request",
+        "path": "purchase-request",
+        "permission": "subject.ventas.purchase-request.read"
+      },
+      {
+        "id": "ventas.supplier-invoice",
+        "path": "supplier-invoice",
+        "permission": "subject.ventas.supplier-invoice.read"
+      },
+      {
+        "id": "ventas.supplier-payment",
+        "path": "supplier-payment",
+        "permission": "subject.ventas.supplier-payment.read"
+      }
+    ],
+    "storage": {
+      "domain": "shared-nox-postgres",
+      "files": false
+    },
+    "resources": {
+      "purchase-order": "purchase-order",
+      "pedidos": "pedidos",
+      "invoice-request": "invoice-request",
+      "products": "products",
+      "lista-de-precios": "lista-de-precios",
+      "contacto": "contacto",
+      "sku": "sku",
+      "purchase-request": "purchase-request",
+      "supplier-invoice": "supplier-invoice",
+      "supplier-payment": "supplier-payment"
+    },
+    "dependsOn": [
+      "subject-almacen"
+    ]
+  }
+}
