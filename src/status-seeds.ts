@@ -27,11 +27,11 @@ function seed(model_id: string, field_name: string, options: StatusOption[]): St
 
 /** Órdenes de compra (form + RAW_DEFAULTS núcleo, sin strip). */
 export const PURCHASE_ORDER_ESTADO_OPTIONS: StatusOption[] = [
-  { value: "borrador", label: "Borrador", color: "#ffc107", icon: "fas fa-file" },
-  { value: "aprobada", label: "Aprobada", color: "#0dcaf0", icon: "fas fa-thumbs-up" },
-  { value: "parcialmente_recibida", label: "Recepción parcial", color: "#ffc107", icon: "fas fa-box-open" },
-  { value: "confirmada", label: "Confirmada", color: "#198754", icon: "fas fa-check-circle" },
-  { value: "archivada", label: "Archivada", color: "#dc3545", icon: "fas fa-archive" },
+  { value: "borrador", label: "Borrador", color: "#ffc107", icon: "file-earmark" },
+  { value: "aprobada", label: "Aprobada", color: "#0dcaf0", icon: "hand-thumbs-up" },
+  { value: "parcialmente_recibida", label: "Recepción parcial", color: "#ffc107", icon: "box-seam" },
+  { value: "confirmada", label: "Confirmada", color: "#198754", icon: "check-circle" },
+  { value: "archivada", label: "Archivada", color: "#dc3545", icon: "archive" },
 ];
 
 /**
@@ -39,13 +39,13 @@ export const PURCHASE_ORDER_ESTADO_OPTIONS: StatusOption[] = [
  * `pedidos.routes.ts` (por_surtir → surtiendo).
  */
 export const PEDIDOS_ESTADO_OPTIONS: StatusOption[] = [
-  { value: "borrador", label: "Borrador", color: "#6c757d", icon: "fas fa-file" },
-  { value: "confirmado", label: "Confirmado", color: "#0d6efd", icon: "fas fa-check" },
-  { value: "por_surtir", label: "Por surtir", color: "#ffc107", icon: "fas fa-hourglass-half" },
-  { value: "surtiendo", label: "Surtiendo", color: "#0dcaf0", icon: "fas fa-dolly" },
-  { value: "surtido", label: "Surtido", color: "#198754", icon: "fas fa-box" },
-  { value: "enviado", label: "Enviado", color: "#198754", icon: "fas fa-truck" },
-  { value: "cancelado", label: "Cancelado", color: "#dc3545", icon: "fas fa-ban" },
+  { value: "borrador", label: "Borrador", color: "#6c757d", icon: "file-earmark" },
+  { value: "confirmado", label: "Confirmado", color: "#0d6efd", icon: "check" },
+  { value: "por_surtir", label: "Por surtir", color: "#ffc107", icon: "hourglass-split" },
+  { value: "surtiendo", label: "Surtiendo", color: "#0dcaf0", icon: "truck-flatbed" },
+  { value: "surtido", label: "Surtido", color: "#198754", icon: "box" },
+  { value: "enviado", label: "Enviado", color: "#198754", icon: "truck" },
+  { value: "cancelado", label: "Cancelado", color: "#dc3545", icon: "ban" },
 ];
 
 export const STATUS_OPTION_SEEDS: StatusOptionSeed[] = [

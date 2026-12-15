@@ -23,7 +23,7 @@ describe("status seeds", () => {
     expect(ped.options.map((o) => o.value)).toContain("por_surtir");
     expect(
       [...po.options, ...ped.options].every(
-        (o) => /^#[0-9a-f]{6}$/.test(o.color) && /^fas fa-[a-z0-9-]+$/.test(o.icon ?? ""),
+        (o) => /^#[0-9a-f]{6}$/.test(o.color) && /^[a-z][a-z0-9-]*$/.test(o.icon ?? ""),
       ),
     ).toBe(true);
   });
